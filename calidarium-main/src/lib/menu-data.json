@@ -1,15 +1,15 @@
 [
   {
-    "category": "pizze",
+    "category": "Pizze",
     "name": "Stria",
     "ingredients": "focaccia all'olio d'oliva, grana e rosmarino",
-    "price": 9.0
+    "price": 3.5
   },
   {
     "category": "Pizze",
-    "name": "ciao mamma",
+    "name": "Marinara",
     "ingredients": "pomodoro, olio, aglio e origano",
-    "price": 9.0
+    "price": 4.0
   },
   {
     "category": "Pizze",
