@@ -1,0 +1,518 @@
+[
+  {
+    "category": "Pizze",
+    "name": "Stria",
+    "ingredients": "focaccia all'olio d'oliva, grana e rosmarino",
+    "price": 3.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Marinara",
+    "ingredients": "pomodoro, olio, aglio e origano",
+    "price": 4.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Margherita",
+    "ingredients": "pomodoro, mozzarella",
+    "price": 5.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Napoletana",
+    "ingredients": "pomodoro, mozzarella, acciughe e olive nere",
+    "price": 6.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Romana",
+    "ingredients": "pomodoro, mozzarella, acciughe, capperi e origano",
+    "price": 6.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Wurstel",
+    "ingredients": "pomodoro, mozzarella e wurstel",
+    "price": 6.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Diavola",
+    "ingredients": "pomodoro, mozzarella, salamino piccante, acciughe, capperi e origano",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Quattro Formaggi",
+    "ingredients": "pomodoro, mozzarella, gorgonzola, monte veronese e grana",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Prosciutto e Funghi",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto e funghi",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Ortolana",
+    "ingredients": "pomodoro, mozzarella e verdure miste",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Capricciosa",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi e capperi",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Trentina",
+    "ingredients": "pomodoro, mozzarella, funghi e speck in uscita",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Quattro Stagioni",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi e olive",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Tonno Cipolla",
+    "ingredients": "pomodoro, mozzarella, tonno e cipolla",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Calzone",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi e ricotta",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Veneta",
+    "ingredients": "pomodoro, mozzarella, salsiccia e cipolla",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Piemontese",
+    "ingredients": "pomodoro, mozzarella, fontina valdostana, misto bosco e prosciutto di Praga in uscita",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Italiana",
+    "ingredients": "pomodoro, mozzarella, stracchino, pomodorini e rucola",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Trevisana",
+    "ingredients": "pomodoro, mozzarella, radicchio e grana",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Valtellina",
+    "ingredients": "pomodoro, mozzarella, funghi porcini, bresaola in uscita e grana a scaglie",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Boscaiola",
+    "ingredients": "pomodoro, mozzarella, misto bosco",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Delicata",
+    "ingredients": "pomodoro, mozzarella, zucchine, philadelphia e gamberetti",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Porcellina",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, wurstel, salsiccia e salamino piccante",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Mediterranea",
+    "ingredients": "pomodoro, mozzarella, tonno e olive",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Saporita",
+    "ingredients": "pomodoro, mozzarella, gorgonzola, pancetta affumicata e salamino piccante",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Parmigiana",
+    "ingredients": "pomodoro, mozzarella, melanzane fritte e grana",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Inverno",
+    "ingredients": "pomodoro, mozzarella, radicchio rosso, salsiccia e taleggio",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Angelica",
+    "ingredients": "pomodoro, mozzarella, philadelphia e prosciutto crudo in uscita",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Bufala",
+    "ingredients": "pomodoro, mozzarella di bufala e basilico",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Bufalina",
+    "ingredients": "pomodoro, mozzarella di bufala, pomodorini e rucola",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Patatosa",
+    "ingredients": "pomodoro, mozzarella, wurstel e patatine fritte",
+    "price": 7.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Calidarium",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, maionese e uovo",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Calabrese",
+    "ingredients": "pomodoro, mozzarella, peperoni, acciughe e salamino piccante",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Carbonara",
+    "ingredients": "pomodoro, mozzarella, pancetta affumicata, uovo e grana",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Preziosa",
+    "ingredients": "pomodoro, mozzarella, crema di zucca, porcini e grana a scaglie",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Oliver",
+    "ingredients": "pomodoro, mozzarella, crema di zucca, pancetta affumicata e grana",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Giunone",
+    "ingredients": "pomodoro, mozzarella, funghi freschi, brie, crudo in uscita e pepe",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Nuvola",
+    "ingredients": "pomodoro, mozzarella, tonno, ricotta e rucola",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Stella Alpina",
+    "ingredients": "pomodoro, mozzarella, finferli, asiago e pancetta arrotolata in uscita",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Montanara",
+    "ingredients": "pomodoro, mozzarella, finferli, scamorza e lardo affettato in uscita",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Cantabrico",
+    "ingredients": "pomodoro, mozzarella di bufala, acciughe del Cantabrico e prezzemolo",
+    "price": 10.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Mozart",
+    "ingredients": "pomodoro, mozzarella, gorgonzola, salsiccia e funghi",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Friarielli",
+    "ingredients": "pomodoro, mozzarella, friarielli, salsiccia e grana",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Imperiale",
+    "ingredients": "pomodoro, mozzarella, cipolla, tonno, peperoni, olive e salamino piccante",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Gustosa",
+    "ingredients": "pomodoro, mozzarella, porchetta, porcini e grana",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Beethoven",
+    "ingredients": "pomodoro, mozzarella, gorgonzola, friarielli, cipolla, funghi e salamino",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze",
+    "name": "Golosa",
+    "ingredients": "pomodoro, mozzarella, cipolla, funghi, melanzane fritte e salamino",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Casa",
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, wurstel, salamino piccante e grana",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "La Rocca",
+    "ingredients": "pomodoro, mozzarella, misto bosco, brie, salsiccia e speck in uscita",
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Gitana",
+    "ingredients": "pomodoro, mozzarella, tonno, peperoni, funghi e salamino piccante",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Valdostana",
+    "ingredients": "mozzarella, fontina valdostana e speck in uscita",
+    "price": 7.5
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Lessinia",
+    "ingredients": "mozzarella, monte veronese, salsiccia e rucola",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Sfiziosa",
+    "ingredients": "mozzarella, zucchine grigliate, philadelphia e prosciutto crudo in uscita",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Tricolore",
+    "ingredients": "mozzarella, zucchine grigliate, pomodorini semisecchi e philadelphia",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Siciliana",
+    "ingredients": "mozzarella, frutti del cappero, pomodorini semisecchi, olive e salamino piccante",
+    "price": 8.5
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Primavera",
+    "ingredients": "mozzarella, prosciutto di Praga, stracchino e carciofi",
+    "price": 8.0
+  },
+  {
+    "category": "Pizze bianche (senza pomodoro)",
+    "name": "Jenny",
+    "ingredients": "mozzarella, crema di asparagi e salmone affumicato",
+    "price": 10.0
+  },
+  {
+    "category": "Antipasti",
+    "name": "Tagliere di salumi misti",
+    "ingredients": "",
+    "price": 10.0
+  },
+  {
+    "category": "Primi",
+    "name": "Fettuccine al salmone",
+    "ingredients": "",
+    "price": 9.0
+  },
+  {
+    "category": "Primi",
+    "name": "Bigoli all'anatra",
+    "ingredients": "",
+    "price": 8.0
+  },
+  {
+    "category": "Primi",
+    "name": "Pennette con zucchine e gamberetti",
+    "ingredients": "",
+    "price": 8.0
+  },
+  {
+    "category": "Primi",
+    "name": "Spaghetti allo scoglio",
+    "ingredients": "",
+    "price": 12.0
+  },
+  {
+    "category": "Primi",
+    "name": "Sughi a richiesta",
+    "ingredients": "amatriciana, pomodoro, ragù, sardella, aglio olio e peperoncino, carbonara",
+    "price": 7.0
+  },
+  {
+    "category": "Secondi",
+    "name": "Grigliata mista di carne",
+    "ingredients": "",
+    "price": 12.0
+  },
+  {
+    "category": "Secondi",
+    "name": "Costata di manzo alla griglia",
+    "ingredients": "",
+    "price": 14.0
+  },
+  {
+    "category": "Secondi",
+    "name": "Tagliata di manzo con rucola e grana",
+    "ingredients": "",
+    "price": 14.0
+  },
+  {
+    "category": "Secondi",
+    "name": "Prosciutto crudo e melone",
+    "ingredients": "in stagione",
+    "price": 8.0
+  },
+  {
+    "category": "Secondi",
+    "name": "Fritto misto imperiale",
+    "ingredients": "",
+    "price": 14.0
+  },
+  {
+    "category": "Contorni",
+    "name": "Verdura cotta di stagione",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Contorni",
+    "name": "Verdure alla griglia",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Contorni",
+    "name": "Patate al forno",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Contorni",
+    "name": "Patatine fritte",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Contorni",
+    "name": "Insalata mista",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Insalatone",
+    "name": "Fantasia",
+    "ingredients": "insalata verde, tonno, mozzarelline, carote e pomodorini",
+    "price": 8.0
+  },
+  {
+    "category": "Insalatone",
+    "name": "Marina",
+    "ingredients": "insalata verde, carote, capesante, gamberetti e salsa rosa",
+    "price": 8.0
+  },
+  {
+    "category": "Insalatone",
+    "name": "Caprese",
+    "ingredients": "insalata verde, pomodoro, mozzarella a fette, olive e origano",
+    "price": 8.0
+  },
+  {
+    "category": "Insalatone",
+    "name": "Insalata di polpo con patate lesse",
+    "ingredients": "",
+    "price": 10.0
+  },
+  {
+    "category": "Menu bimbi",
+    "name": "Pasta al ragù",
+    "ingredients": "",
+    "price": 5.0
+  },
+  {
+    "category": "Menu bimbi",
+    "name": "Cotoletta e patatine fritte",
+    "ingredients": "",
+    "price": 8.0
+  },
+  {
+    "category": "Menu bimbi",
+    "name": "Wurstel ai ferri e patatine fritte",
+    "ingredients": "",
+    "price": 7.0
+  },
+  {
+    "category": "Dolci",
+    "name": "Cheesecake",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Tiramisù",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Panna cotta",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Torta della nonna",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Meringata",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Sorbetto",
+    "ingredients": "",
+    "price": 2.5
+  }
+]
