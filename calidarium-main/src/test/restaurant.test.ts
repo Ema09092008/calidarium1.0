@@ -41,8 +41,8 @@ describe("Menu fornito", () => {
   it("nessun risultato per ingrediente assente", () =>
     expect(menu.filter((i) => matchesMenu(i, "ananas"))).toHaveLength(0));
   it("prezzi del documento", () => {
-    expect(menu.find((i) => i.name === "Margherita")?.price).toBe(5);
+    expect(menu.find((i) => i.name === "Margherita")?.price).toBe(6);
     expect(menu.find((i) => i.name === "Calidarium")?.price).toBe(9);
-    expect(menu.find((i) => i.name === "Sorbetto")?.price).toBe(2.5);
+    expect(menu.find((i) => i.name === "Sorbetto al limone o caffè")?.price).toBe(3.5);
   });
 });

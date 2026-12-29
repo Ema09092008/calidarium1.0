@@ -3,55 +3,55 @@
     "category": "Pizze",
     "name": "Stria",
     "ingredients": "focaccia all'olio d'oliva, grana e rosmarino",
-    "price": 3.5
+    "price": 4.0
   },
   {
     "category": "Pizze",
     "name": "Marinara",
     "ingredients": "pomodoro, olio, aglio e origano",
-    "price": 4.0
+    "price": 4.5
   },
   {
     "category": "Pizze",
     "name": "Margherita",
     "ingredients": "pomodoro, mozzarella",
-    "price": 5.0
+    "price": 6.0
   },
   {
     "category": "Pizze",
     "name": "Napoletana",
     "ingredients": "pomodoro, mozzarella, acciughe e olive nere",
-    "price": 6.5
+    "price": 7.5
   },
   {
     "category": "Pizze",
     "name": "Romana",
     "ingredients": "pomodoro, mozzarella, acciughe, capperi e origano",
-    "price": 6.5
+    "price": 7.5
   },
   {
     "category": "Pizze",
     "name": "Wurstel",
     "ingredients": "pomodoro, mozzarella e wurstel",
-    "price": 6.0
+    "price": 7.0
   },
   {
     "category": "Pizze",
     "name": "Diavola",
     "ingredients": "pomodoro, mozzarella, salamino piccante, acciughe, capperi e origano",
-    "price": 7.0
+    "price": 8.0
   },
   {
     "category": "Pizze",
     "name": "Quattro Formaggi",
     "ingredients": "pomodoro, mozzarella, gorgonzola, monte veronese e grana",
-    "price": 7.5
+    "price": 9.0
   },
   {
     "category": "Pizze",
     "name": "Prosciutto e Funghi",
     "ingredients": "pomodoro, mozzarella, prosciutto cotto e funghi",
-    "price": 7.0
+    "price": 8.0
   },
   {
     "category": "Pizze",
@@ -63,7 +63,7 @@
     "category": "Pizze",
     "name": "Capricciosa",
     "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi e capperi",
-    "price": 7.5
+    "price": 9.0
   },
   {
     "category": "Pizze",
@@ -75,25 +75,25 @@
     "category": "Pizze",
     "name": "Quattro Stagioni",
     "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi e olive",
-    "price": 7.5
+    "price": 9.0
   },
   {
     "category": "Pizze",
     "name": "Tonno Cipolla",
     "ingredients": "pomodoro, mozzarella, tonno e cipolla",
-    "price": 7.0
+    "price": 8.0
   },
   {
     "category": "Pizze",
     "name": "Calzone",
     "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi e ricotta",
-    "price": 7.5
+    "price": 8.5
   },
   {
     "category": "Pizze",
     "name": "Veneta",
     "ingredients": "pomodoro, mozzarella, salsiccia e cipolla",
-    "price": 7.0
+    "price": 8.0
   },
   {
     "category": "Pizze",
@@ -230,74 +230,86 @@
   {
     "category": "Pizze",
     "name": "Stella Alpina",
-    "ingredients": "pomodoro, mozzarella, finferli, asiago e pancetta arrotolata in uscita",
-    "price": 9.0
+    "ingredients": "pomodoro, mozzarella, finferli, asiago, pancetta arrotolata in uscita",
+    "price": 10.0
   },
   {
     "category": "Pizze",
     "name": "Montanara",
-    "ingredients": "pomodoro, mozzarella, finferli, scamorza e lardo affettato in uscita",
-    "price": 9.0
+    "ingredients": "pomodoro, mozzarella, finferli, scamorza, lardo affettato in uscita",
+    "price": 10.0
   },
   {
     "category": "Pizze",
     "name": "Cantabrico",
-    "ingredients": "pomodoro, mozzarella di bufala, acciughe del Cantabrico e prezzemolo",
-    "price": 10.0
+    "ingredients": "pomodoro, mozzarella di bufala, acciughe del Cantabrico, prezzemolo",
+    "price": 11.0
   },
   {
     "category": "Pizze",
     "name": "Mozart",
     "ingredients": "pomodoro, mozzarella, gorgonzola, salsiccia e funghi",
-    "price": 7.5
+    "price": 8.5
   },
   {
     "category": "Pizze",
     "name": "Friarielli",
     "ingredients": "pomodoro, mozzarella, friarielli, salsiccia e grana",
-    "price": 7.5
+    "price": 8.5
   },
   {
     "category": "Pizze",
     "name": "Imperiale",
-    "ingredients": "pomodoro, mozzarella, cipolla, tonno, peperoni, olive e salamino piccante",
-    "price": 8.0
+    "ingredients": "pomodoro, mozzarella, cipolla, tonno, peperoni, olive, salamino piccante",
+    "price": 9.5
   },
   {
     "category": "Pizze",
     "name": "Gustosa",
     "ingredients": "pomodoro, mozzarella, porchetta, porcini e grana",
-    "price": 8.5
+    "price": 9.5
   },
   {
     "category": "Pizze",
     "name": "Beethoven",
-    "ingredients": "pomodoro, mozzarella, gorgonzola, friarielli, cipolla, funghi e salamino",
-    "price": 8.5
+    "ingredients": "pomodoro, mozzarella, friarielli, gorgonzola, funghi, cipolle, salamino",
+    "price": 10.0
   },
   {
     "category": "Pizze",
     "name": "Golosa",
-    "ingredients": "pomodoro, mozzarella, cipolla, funghi, melanzane fritte e salamino",
-    "price": 8.0
+    "ingredients": "pomodoro, mozzarella, cipolla, funghi, melanzane fritte e salamino piccante",
+    "price": 9.5
   },
   {
     "category": "Pizze",
     "name": "Casa",
-    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, wurstel, salamino piccante e grana",
-    "price": 9.0
+    "ingredients": "pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, würstel, salamino piccante e grana",
+    "price": 10.0
   },
   {
     "category": "Pizze",
     "name": "La Rocca",
-    "ingredients": "pomodoro, mozzarella, misto bosco, brie, salsiccia e speck in uscita",
-    "price": 9.0
+    "ingredients": "pomodoro, mozzarella, misto bosco, briè, salsiccia e speck in uscita",
+    "price": 9.5
   },
   {
     "category": "Pizze",
     "name": "Gitana",
     "ingredients": "pomodoro, mozzarella, tonno, peperoni, funghi e salamino piccante",
-    "price": 8.5
+    "price": 9.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Pier",
+    "ingredients": "pomodoro, mozzarella, crema di zucca, gorgonzola dolce, finferli, salsiccia",
+    "price": 10.0
+  },
+  {
+    "category": "Pizze",
+    "name": "Chris",
+    "ingredients": "pomodoro, mozzarella, emulsione di basilico, prosciutto crudo e burrata in uscita",
+    "price": 10.0
   },
   {
     "category": "Pizze bianche (senza pomodoro)",
@@ -345,174 +357,432 @@
     "category": "Antipasti",
     "name": "Tagliere di salumi misti",
     "ingredients": "",
-    "price": 10.0
+    "price": 13.0
+  },
+  {
+    "category": "Primi",
+    "name": "Maccheroncini ai formaggi",
+    "ingredients": "pasta fresca fatta in casa",
+    "price": 9.5
   },
   {
     "category": "Primi",
     "name": "Fettuccine al salmone",
-    "ingredients": "",
-    "price": 9.0
+    "ingredients": "pasta fresca fatta in casa",
+    "price": 10.0
   },
   {
     "category": "Primi",
     "name": "Bigoli all'anatra",
-    "ingredients": "",
-    "price": 8.0
+    "ingredients": "pasta fresca fatta in casa",
+    "price": 9.5
   },
   {
     "category": "Primi",
-    "name": "Pennette con zucchine e gamberetti",
-    "ingredients": "",
-    "price": 8.0
-  },
-  {
-    "category": "Primi",
-    "name": "Spaghetti allo scoglio",
-    "ingredients": "",
-    "price": 12.0
+    "name": "Maccheroncini con zucchine e gamberetti",
+    "ingredients": "pasta fresca fatta in casa",
+    "price": 9.5
   },
   {
     "category": "Primi",
     "name": "Sughi a richiesta",
     "ingredients": "amatriciana, pomodoro, ragù, sardella, aglio olio e peperoncino, carbonara",
-    "price": 7.0
+    "price": 9.0
   },
   {
     "category": "Secondi",
-    "name": "Grigliata mista di carne",
-    "ingredients": "",
-    "price": 12.0
+    "name": "Grigliata di carne mista",
+    "ingredients": "braciole, würstel, pollo e salsiccia",
+    "price": 15.0
   },
   {
     "category": "Secondi",
     "name": "Costata di manzo alla griglia",
     "ingredients": "",
-    "price": 14.0
+    "price": 17.0
   },
   {
     "category": "Secondi",
     "name": "Tagliata di manzo con rucola e grana",
     "ingredients": "",
-    "price": 14.0
+    "price": 17.0
   },
   {
     "category": "Secondi",
     "name": "Prosciutto crudo e melone",
     "ingredients": "in stagione",
-    "price": 8.0
+    "price": 9.5
   },
   {
     "category": "Secondi",
     "name": "Fritto misto imperiale",
+    "ingredients": "totano, calamari, code di gambero, gamberoni e capesante",
+    "price": 16.5
+  },
+  {
+    "category": "Secondi",
+    "name": "Cotoletta con patatine fritte maxi",
     "ingredients": "",
-    "price": 14.0
+    "price": 13.0
   },
   {
     "category": "Contorni",
     "name": "Verdura cotta di stagione",
     "ingredients": "",
-    "price": 3.5
+    "price": 4.0
   },
   {
     "category": "Contorni",
     "name": "Verdure alla griglia",
-    "ingredients": "",
-    "price": 3.5
+    "ingredients": "melanzane e zucchine",
+    "price": 4.0
   },
   {
     "category": "Contorni",
     "name": "Patate al forno",
-    "ingredients": "",
-    "price": 3.5
+    "ingredients": "ai profumi di erbe aromatiche",
+    "price": 4.0
   },
   {
     "category": "Contorni",
     "name": "Patatine fritte",
     "ingredients": "",
-    "price": 3.5
+    "price": 4.0
   },
   {
     "category": "Contorni",
     "name": "Insalata mista",
-    "ingredients": "",
-    "price": 3.5
+    "ingredients": "insalata verde, pomodori e carote",
+    "price": 4.0
   },
   {
     "category": "Insalatone",
     "name": "Fantasia",
     "ingredients": "insalata verde, tonno, mozzarelline, carote e pomodorini",
-    "price": 8.0
+    "price": 9.0
   },
   {
     "category": "Insalatone",
     "name": "Marina",
     "ingredients": "insalata verde, carote, capesante, gamberetti e salsa rosa",
-    "price": 8.0
+    "price": 10.0
   },
   {
     "category": "Insalatone",
     "name": "Caprese",
     "ingredients": "insalata verde, pomodoro, mozzarella a fette, olive e origano",
-    "price": 8.0
-  },
-  {
-    "category": "Insalatone",
-    "name": "Insalata di polpo con patate lesse",
-    "ingredients": "",
-    "price": 10.0
+    "price": 9.0
   },
   {
     "category": "Menu bimbi",
-    "name": "Pasta al ragù",
+    "name": "Pasta al ragù baby",
+    "ingredients": "",
+    "price": 6.5
+  },
+  {
+    "category": "Menu bimbi",
+    "name": "Cotoletta con patatine fritte baby",
+    "ingredients": "",
+    "price": 9.0
+  },
+  {
+    "category": "Menu bimbi",
+    "name": "Würstel ai ferri e patatine fritte baby",
+    "ingredients": "",
+    "price": 8.5
+  },
+  {
+    "category": "Dolci",
+    "name": "Profiterole al cioccolato",
     "ingredients": "",
     "price": 5.0
   },
   {
-    "category": "Menu bimbi",
-    "name": "Cotoletta e patatine fritte",
-    "ingredients": "",
-    "price": 8.0
-  },
-  {
-    "category": "Menu bimbi",
-    "name": "Wurstel ai ferri e patatine fritte",
-    "ingredients": "",
-    "price": 7.0
+    "category": "Dolci",
+    "name": "Cheesecake",
+    "ingredients": "pasta frolla con ripieno ai formaggi e marmellata ai frutti di bosco",
+    "price": 5.0
   },
   {
     "category": "Dolci",
-    "name": "Cheesecake",
+    "name": "Torta ai tre cioccolati",
     "ingredients": "",
-    "price": 3.5
+    "price": 5.0
+  },
+  {
+    "category": "Dolci",
+    "name": "Semifreddo all'amaretto",
+    "ingredients": "",
+    "price": 5.0
   },
   {
     "category": "Dolci",
     "name": "Tiramisù",
     "ingredients": "",
-    "price": 3.5
+    "price": 5.0
   },
   {
     "category": "Dolci",
     "name": "Panna cotta",
+    "ingredients": "cioccolato, caramello, frutti di bosco",
+    "price": 5.0
+  },
+  {
+    "category": "Dolci",
+    "name": "Tartufo bianco o nero",
     "ingredients": "",
-    "price": 3.5
+    "price": 5.0
   },
   {
     "category": "Dolci",
     "name": "Torta della nonna",
-    "ingredients": "",
-    "price": 3.5
+    "ingredients": "crema e pinoli",
+    "price": 5.0
   },
   {
     "category": "Dolci",
     "name": "Meringata",
     "ingredients": "",
-    "price": 3.5
+    "price": 5.0
   },
   {
     "category": "Dolci",
-    "name": "Sorbetto",
+    "name": "Sorbetto al limone o caffè",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Birre alla spina",
+    "name": "Pedavena 20 cl",
+    "ingredients": "Hell, 5,0%, bionda",
+    "price": 2.9
+  },
+  {
+    "category": "Birre alla spina",
+    "name": "Pedavena 40 cl",
+    "ingredients": "Hell, 5,0%, bionda",
+    "price": 5.5
+  },
+  {
+    "category": "Birre alla spina",
+    "name": "Meisel Weiss 30 cl",
+    "ingredients": "Weisse, 5,2%, bionda",
+    "price": 3.5
+  },
+  {
+    "category": "Birre alla spina",
+    "name": "Meisel Weiss 50 cl",
+    "ingredients": "Weisse, 5,2%, bionda",
+    "price": 6.5
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hacker-Pschorr Münchner Gold 50 cl",
+    "ingredients": "Export, 5,5%, bionda",
+    "price": 6.0
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hacker-Pschorr Kellerbier 50 cl",
+    "ingredients": "Keller, 5,5%, bionda",
+    "price": 6.0
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hacker-Pschorr Hefe Weiss 50 cl",
+    "ingredients": "Weizen, 5,5%, bionda",
+    "price": 6.6
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hacker-Pschorr Münchner Dunkel 50 cl",
+    "ingredients": "Keller, 5,0%, rossa",
+    "price": 6.0
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hacker-Pschorr Radler 50 cl",
+    "ingredients": "Radler, 2,5%, bionda",
+    "price": 6.0
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Hoegaarden Blanche 33 cl",
+    "ingredients": "Blanche, 4,9%, paglierina",
+    "price": 4.5
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Dolomiti Rossa 033 33 cl",
+    "ingredients": "Dunkel Bock, 6,7%, rossa",
+    "price": 3.8
+  },
+  {
+    "category": "Birre in bottiglia",
+    "name": "Forst Analcolica 33 cl",
+    "ingredients": "Hell analcolica, 0,0%, bionda",
+    "price": 3.0
+  },
+  {
+    "category": "Bibite",
+    "name": "Coca Cola alla spina 30 cl",
+    "ingredients": "",
+    "price": 3.0
+  },
+  {
+    "category": "Bibite",
+    "name": "Coca Cola alla spina 50 cl",
+    "ingredients": "",
+    "price": 5.0
+  },
+  {
+    "category": "Bibite",
+    "name": "Acqua 75 cl",
+    "ingredients": "",
+    "price": 2.8
+  },
+  {
+    "category": "Bibite",
+    "name": "Bibite in lattina",
+    "ingredients": "Coca Cola, Coca Cola Zero, Fanta, Sprite, Lemonsoda, Chinotto, tè al limone, tè alla pesca",
+    "price": 2.8
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Aperitivo",
+    "ingredients": "",
+    "price": 4.0
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Liquori nazionali",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Liquori esteri",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Grappe",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Cappuccio",
+    "ingredients": "",
+    "price": 1.7
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Ginseng",
+    "ingredients": "",
+    "price": 1.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Caffè doppio",
     "ingredients": "",
     "price": 2.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Caffè",
+    "ingredients": "",
+    "price": 1.4
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Caffè decaffeinato",
+    "ingredients": "",
+    "price": 1.5
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Caffè corretto",
+    "ingredients": "",
+    "price": 1.7
+  },
+  {
+    "category": "Liquori e caffetteria",
+    "name": "Orzo",
+    "ingredients": "",
+    "price": 1.5
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Bianco frizzante, calice",
+    "ingredients": "",
+    "price": 1.8
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Bianco frizzante, 25 cl",
+    "ingredients": "",
+    "price": 3.0
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Bianco frizzante, 50 cl",
+    "ingredients": "",
+    "price": 5.5
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Bianco frizzante, 1 l",
+    "ingredients": "",
+    "price": 10.0
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Rabosello, calice",
+    "ingredients": "",
+    "price": 2.0
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Rabosello, 25 cl",
+    "ingredients": "",
+    "price": 3.5
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Rabosello, 50 cl",
+    "ingredients": "",
+    "price": 6.5
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Rabosello, 1 l",
+    "ingredients": "",
+    "price": 12.0
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Vino rosso sfuso, calice",
+    "ingredients": "",
+    "price": 1.8
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Vino rosso sfuso, 25 cl",
+    "ingredients": "",
+    "price": 3.0
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Vino rosso sfuso, 50 cl",
+    "ingredients": "",
+    "price": 5.5
+  },
+  {
+    "category": "Vini alla spina",
+    "name": "Vino rosso sfuso, 1 l",
+    "ingredients": "",
+    "price": 10.0
   }
 ]

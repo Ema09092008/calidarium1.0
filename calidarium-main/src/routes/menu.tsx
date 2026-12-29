@@ -19,7 +19,7 @@ export const Route = createFileRoute("/menu")({
 // La pizza del mese compare dopo la sesta pizza.
 const tutti = [...items.slice(0, 6), pizzaDelMese, ...items.slice(6)];
 // Nomi delle schede.
-const tabs = ["Pizze", "Cucina", "Insalatone", "Bimbi", "Dolci"];
+const tabs = ["Pizze", "Cucina", "Insalatone", "Bimbi", "Dolci", "Bevande"];
 
 // La scheda e il testo cercato sono salvati nell'indirizzo della pagina.
 function MenuPage() {
@@ -29,13 +29,21 @@ function MenuPage() {
   const q = search.q ?? "";
   // Quali categorie mostrare in ciascuna scheda.
   const categories =
-    tab === "Pizze"
-      ? ["Pizze", "Pizze bianche (senza pomodoro)"]
-      : tab === "Cucina"
-        ? ["Antipasti", "Primi", "Secondi", "Contorni"]
-        : tab === "Bimbi"
-          ? ["Menu bimbi"]
-          : [tab];
+    tab === "Bevande"
+      ? [
+          "Birre alla spina",
+          "Birre in bottiglia",
+          "Bibite",
+          "Liquori e caffetteria",
+          "Vini alla spina",
+        ]
+      : tab === "Pizze"
+        ? ["Pizze", "Pizze bianche (senza pomodoro)"]
+        : tab === "Cucina"
+          ? ["Antipasti", "Primi", "Secondi", "Contorni"]
+          : tab === "Bimbi"
+            ? ["Menu bimbi"]
+            : [tab];
   // Con una ricerca attiva si cerca in tutto il menu.
   const filtered = tutti.filter(
     (i) => matchesMenu(i, q) && (q.trim() || categories.includes(i.category)),
