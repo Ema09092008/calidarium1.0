@@ -1,3 +1,4 @@
+/* Pagina di emergenza mostrata se il server va in errore. */
 export function renderErrorPage(): string {
   return `<!doctype html>
 <html lang="en">

@@ -1,3 +1,4 @@
+/* Regole di controllo della qualità del codice. */
 import js from "@eslint/js";
 import eslintPluginPrettier from "eslint-plugin-prettier/recommended";
 import globals from "globals";

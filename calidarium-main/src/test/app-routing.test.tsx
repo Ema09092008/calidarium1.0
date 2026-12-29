@@ -1,3 +1,4 @@
+/* Test automatici: controllano che le pagine si aprano. Si lanciano con "bun run test". */
 import { QueryClient } from "@tanstack/react-query";
 import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";

@@ -1,3 +1,4 @@
+/* Struttura comune a tutte le pagine: font, stile, testata e fondo pagina. */
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -24,6 +25,7 @@ import "@fontsource/playfair-display/400-italic.css";
 import "@fontsource/playfair-display/500-italic.css";
 import appCss from "../styles.css?url";
 
+// Pagina "404 non trovata".
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -46,6 +48,7 @@ function NotFoundComponent() {
   );
 }
 
+// Messaggio se una pagina non si carica.
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
@@ -81,6 +84,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+// Impostazioni generali del sito: titolo, descrizione, stile e icona.
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     // Replace these placeholders with the app's name and description when first building the app.
@@ -90,13 +94,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Calidarium | Pizzeria Ristorante a Caldiero (VR)" },
-      { name: "description", content: "Pizza cotta a legna, cucina italiana e il piacere di stare insieme a Caldiero." },
+      {
+        name: "description",
+        content: "Pizza cotta a legna, cucina italiana e il piacere di stare insieme a Caldiero.",
+      },
       { name: "author", content: "Calidarium" },
       { property: "og:title", content: "Calidarium | Pizzeria Ristorante a Caldiero (VR)" },
-      { property: "og:description", content: "Pizza cotta a legna, cucina italiana e il piacere di stare insieme a Caldiero." },
+      {
+        property: "og:description",
+        content: "Pizza cotta a legna, cucina italiana e il piacere di stare insieme a Caldiero.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      
     ],
     links: [
       {
@@ -112,6 +121,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+// Lo scheletro HTML.
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="it">
@@ -126,6 +136,7 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+// Testata + pagina corrente (Outlet) + fondo pagina.
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 

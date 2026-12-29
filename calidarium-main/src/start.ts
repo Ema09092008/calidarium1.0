@@ -1,3 +1,4 @@
+/* Protezioni del server: gestione errori e controllo delle richieste da altri siti. */
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";

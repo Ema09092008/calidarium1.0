@@ -1,3 +1,4 @@
+/* Punto di ingresso del server: genera le pagine e gestisce gli errori. Non serve modificarlo. */
 import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";

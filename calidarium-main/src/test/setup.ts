@@ -1,3 +1,4 @@
+/* Preparazione dell'ambiente dei test. */
 import "@testing-library/jest-dom/vitest";
 
 Object.defineProperty(window, "scrollTo", {
